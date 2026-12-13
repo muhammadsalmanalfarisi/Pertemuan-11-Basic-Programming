@@ -1,0 +1,104 @@
+/* MUSHOKU TENSEI — Landing Page About (Module 11) */
+:root {
+  --ink: #1e2c2b;
+  --muted: #687674;
+  --cream: #f6f4ec;
+  --green: #426b57;
+  --gold: #d7a95d;
+  --white: #fff;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--cream);
+  color: var(--ink);
+  font-family: "DM Sans", sans-serif;
+}
+a { color: inherit; text-decoration: none; }
+.site-header {
+  position: absolute; z-index: 5; top: 0; left: 0; width: 100%;
+  padding: 24px 7%; display: flex; align-items: center; justify-content: space-between;
+  color: white; border-bottom: 1px solid rgba(255,255,255,.2);
+}
+.brand { font-weight: 700; letter-spacing: .16em; font-size: 14px; }
+.brand small { display: block; margin-left: 24px; margin-top: 2px; font-size: 8px; letter-spacing: .42em; }
+.brand-mark { color: #f4cf8b; font-size: 22px; vertical-align: middle; margin-right: 7px; }
+nav { display: flex; gap: 34px; font-size: 13px; color: rgba(255,255,255,.88); }
+nav a:hover, .text-link:hover { color: var(--gold); }
+.nav-cta { font-size: 12px; border: 1px solid rgba(255,255,255,.65); padding: 11px 16px; border-radius: 2px; }
+.nav-cta span { margin-left: 12px; color: #f4cf8b; }
+.hero {
+  min-height: 680px; height: 90vh; max-height: 850px; position: relative;
+  display: flex; align-items: center; padding: 120px 10% 80px;
+  color: white; overflow: hidden;
+  background: linear-gradient(90deg, rgba(17,35,34,.78), rgba(17,35,34,.23) 70%, rgba(17,35,34,.06)),
+    url("assets/mushoku-world.jpg") center 48%/cover no-repeat;
+}
+.hero-shade { position: absolute; inset: 0; background: linear-gradient(0deg, rgba(18,33,30,.24), transparent 40%); }
+.hero-content { position: relative; max-width: 650px; }
+.eyebrow { font-size: 10px; letter-spacing: .24em; font-weight: 700; color: #f0d29c; display: flex; align-items: center; gap: 12px; }
+.eyebrow span { width: 30px; height: 1px; background: currentColor; display: inline-block; }
+h1, h2 { font-family: "Playfair Display", Georgia, serif; font-weight: 700; letter-spacing: -.035em; }
+.hero h1 { font-size: clamp(56px, 8vw, 100px); line-height: .99; margin: 25px 0 22px; }
+h1 em, h2 em { color: #e7c17e; font-weight: 600; }
+.hero-copy { max-width: 440px; line-height: 1.8; font-size: 15px; color: rgba(255,255,255,.83); }
+.primary-button {
+  display: inline-flex; gap: 35px; align-items: center; margin-top: 34px; padding: 15px 19px;
+  background: #d6ad6d; color: #23332d; font-size: 12px; font-weight: 700; transition: .25s ease;
+}
+.primary-button:hover { background: #f0d29c; transform: translateY(-3px); }
+.primary-button span { font-size: 17px; }
+.hero-note { position: absolute; bottom: 30px; left: 10%; right: 10%; display: flex; justify-content: space-between; font-size: 9px; letter-spacing: .18em; color: rgba(255,255,255,.7); }
+.about-section { padding: 105px 8% 120px; max-width: 1500px; margin: auto; }
+.section-heading { display: flex; justify-content: space-between; align-items: end; gap: 40px; margin-bottom: 48px; }
+.eyebrow.dark { color: var(--green); }
+.section-heading h2 { font-size: clamp(42px, 5vw, 65px); line-height: 1.04; margin-top: 18px; }
+.section-heading h2 em { color: var(--green); }
+.section-intro { max-width: 360px; color: var(--muted); font-size: 14px; line-height: 1.9; padding-bottom: 5px; }
+.story-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.story-card { background: white; box-shadow: 0 12px 35px rgba(35,52,43,.08); overflow: hidden; border-radius: 4px; transition: transform .3s, box-shadow .3s; }
+.story-card:hover { transform: translateY(-7px); box-shadow: 0 18px 40px rgba(35,52,43,.14); }
+.card-image { position: relative; height: 245px; overflow: hidden; background: #d8e0d3; }
+.card-image img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .6s; }
+.story-card:hover .card-image img { transform: scale(1.06); }
+.card-number { position: absolute; right: 15px; bottom: 14px; color: white; font-family: Georgia, serif; font-size: 22px; text-shadow: 0 2px 8px #223; }
+.card-content { padding: 25px 24px 28px; }
+.card-kicker { font-size: 9px; letter-spacing: .2em; color: #9a8054; font-weight: 700; margin-bottom: 12px; }
+.card-content h3 { font-family: "Playfair Display", Georgia, serif; font-size: 24px; margin-bottom: 11px; }
+.card-content > p:not(.card-kicker) { color: var(--muted); font-size: 13px; line-height: 1.8; min-height: 70px; }
+.text-link { display: inline-flex; align-items: center; gap: 22px; margin-top: 20px; font-size: 11px; font-weight: 700; color: var(--green); letter-spacing: .04em; }
+.text-link span { font-size: 16px; }
+.closing { text-align: center; padding: 90px 20px 100px; color: white; background: linear-gradient(rgba(26,53,45,.78), rgba(26,53,45,.82)), url("assets/mushoku-journey.jpg") center/cover; }
+.closing .eyebrow { justify-content: center; }
+.closing h2 { font-size: clamp(42px, 6vw, 68px); line-height: 1.08; margin-top: 20px; }
+.light-button { background: #f2dfbd; }
+footer { display: flex; justify-content: space-between; gap: 20px; padding: 22px 8%; font-size: 9px; letter-spacing: .1em; color: #75817a; background: #eeece3; }
+.reveal { opacity: 0; transform: translateY(45px); transition: opacity .75s ease, transform .75s ease; }
+.reveal.active { opacity: 1; transform: translateY(0); }
+.reveal:nth-child(2) { transition-delay: .12s; }
+.reveal:nth-child(3) { transition-delay: .24s; }
+
+@media (max-width: 850px) {
+  .site-header { padding: 20px 5%; }
+  nav { gap: 17px; }
+  .nav-cta { display: none; }
+  .hero { min-height: 620px; padding-left: 7%; }
+  .hero-note { left: 7%; right: 7%; }
+  .about-section { padding: 80px 6%; }
+  .story-grid { grid-template-columns: 1fr 1fr; }
+  .section-heading { align-items: start; flex-direction: column; gap: 18px; }
+}
+@media (max-width: 560px) {
+  .site-header { align-items: flex-start; }
+  nav { gap: 12px; font-size: 11px; padding-top: 6px; }
+  .brand { font-size: 11px; }
+  .brand small { font-size: 7px; }
+  .hero { height: 78vh; min-height: 570px; background-position: 58% center; }
+  .hero h1 { font-size: 58px; }
+  .hero-copy { font-size: 13px; }
+  .hero-note { font-size: 7px; }
+  .story-grid { grid-template-columns: 1fr; gap: 22px; }
+  .card-image { height: 230px; }
+  .card-content > p:not(.card-kicker) { min-height: 0; }
+  footer { flex-direction: column; text-align: center; }
+}
